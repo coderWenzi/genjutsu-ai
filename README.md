@@ -99,8 +99,8 @@ Genjutsu AI uses one-time credit packs instead of a subscription. Credits never 
 | --- | --- | --- |
 | Trial | $4.99 | 400 |
 | Starter | $14.99 | 1,200 |
-| Creator | $29.99 | 3,000 |
-| Studio | $59.99 | 7,200 |
+| Pro | $29.99 | 3,000 |
+| Max | $59.99 | 7,200 |
 
 The exact credit cost of a video depends on its length and resolution and is shown before you generate. See the [pricing page](https://genjutsu.video/pricing) for current details.
 
